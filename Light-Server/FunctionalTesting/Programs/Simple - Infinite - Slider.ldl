@@ -1,0 +1,12 @@
+{
+	"name" : "Simple - Infinite - Slider",
+	"instructions": [
+		  {	"repeat": {
+  		"times" : 0,
+  		"instructions": [
+    "030100000100000FF000000FF00",
+    "030100000110000FF000000FF00"
+  		]
+  	}}
+	]
+}
